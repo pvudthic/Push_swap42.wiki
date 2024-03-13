@@ -47,7 +47,7 @@ Then 2 stack `a` and `b` maybe not enough becuase we need to partition it over a
 - becuase we have `rotate` instruction so we can assume we got 4 position `top_a`, `top_b`, `bottom_a`, `bottom_b`
 
 <p align="center">
-  <img src="../assets/stack_position.jpg" alt="logo" width="auto" height="auto" />
+  <img src="../assets/stack_position.jpg" alt="img_position" width="auto" height="auto" />
 </p>
 
 The key ideal is If we have `[3, 2, 5, 0, 1, 8, ...]` for random number and choose **2 pivot** not just only 1 pivot then we can split it to `min`, `mid`, `max`

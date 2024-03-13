@@ -9,15 +9,6 @@ We can't just copy method of each sorting algorithm for example swap 2 number we
 
 So have to understand what is characteristic of our picking algorithm and adapt it on our move instruction. Then optimize it by looking deeper what can we make way more effiency. **Feel free for use any algorithm in your own way !**
 
-
-
-
-
-
-
-
-
-
 ### Picking algorithm
 
 On this project I choose [QuickSort](https://www.geeksforgeeks.org/quick-sort/). 
@@ -28,12 +19,6 @@ This [video](https://www.youtube.com/watch?v=WprjBK0p6rw) is very help full to v
 | :-------- | :------- |
 | It is efficient on large data sets. | It is not a good choice for small data sets. |
 | It is a divide algorithm that makes it easier to solve problems. | It is not a stable sort such as choosing not effiency pivot |
-
-    
-
-
-
-
 
 ### Algorithm implementation
 *inspired by this [article](https://medium.com/@ulysse.gerkens/push-swap-in-less-than-4200-operations-c292f034f6c0)*
@@ -46,9 +31,7 @@ Then 2 stack `a` and `b` maybe not enough becuase we need to partition it over a
 
 - becuase we have `rotate` instruction so we can assume we got 4 position `top_a`, `top_b`, `bottom_a`, `bottom_b`
 
-<p align="center">
-  <img src="../assets/stack_position.jpg" alt="img_position" width="auto" height="auto" />
-</p>
+![Image Alt Text](../assets/stack_position.jpg)
 
 The key ideal is If we have `[3, 2, 5, 0, 1, 8, ...]` for random number and choose **2 pivot** not just only 1 pivot then we can split it to `min`, `mid`, `max`
 ```c

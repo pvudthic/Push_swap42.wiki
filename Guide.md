@@ -75,7 +75,21 @@ In large random number will use previous sort pattern combine with position in s
 
   - such as `[1, 0, -2]` no need to partition anymore just simple sort it
 
-- Instead of use 1 pivot I use 2 for reduce size of each range stack becuase of every time we get to low size of chunk as soon ass posible we can get number of sorted quicker 
+- Instead of use 1 pivot I use 2 for reduce size of each range stack becuase of every time we get to low size of chunk as soon ass posible we can get number of sorted quicker.
+
+**> Partition parttern**
+
+Becuase we use 2 pivot and then split it to 3 chunk then partition position has to depend on each parent position of partition. 
+
+| Partition from | to max_range | to mid_rage | to min_rage |
+| :-------- | :------- | :------------------------- | :------------------------- |
+| top_a | bottom_b | top_b | bottom_b |
+| top_b | top_a | bottom_a | bottom_b |
+| bottom_a | top_a | top_a | bottom_b |
+| bottom_b | top_a | bottom_b | top_b |
+
+Move number that greater than pv2 to top_a as soon as possible
+
 <p align="left">
   <img src="https://github.com/pvudthic/Push_swap42/blob/main/assets/sp1.png" alt="pivot_stack" width="auto" height="250px" />
 </p>
@@ -135,7 +149,13 @@ To make less instruction is very challenge and fun. This part is about try and e
 - Every time we partition we waste of instruction
   - try to expand size of base case for sort chunk effiency
   - sort while partition
-- Move number on far position (ex. `top_a` to `bottom_b`) very expensive
-  - while partition chunk select smarter position.
-- Sort on base case not effiency. [This picture](https://github.com/pvudthic/Push_swap42/blob/main/assets/optimize_base.png) is how I reduce instruction by analysis case by case
+- Move number on far position (ex. `top_a` to `bottom_b`) very expensive try to avoid.
+  - while partition chunk select smarter position and better pivot.
 
+- Sort on base case not effiency.
+  - If there are base case size 3 on any position I can configure instruction by [this picture](https://github.com/pvudthic/Push_swap42/blob/main/assets/optimize_base.png) show you how I reduce instruction by analysis case by case
+    - **notes** I use 
+    - position_1 for `top_a`
+    - position_2 for `top_b`
+    - position_3 for `bottom_a`
+    - position_4 for `bottom_b`

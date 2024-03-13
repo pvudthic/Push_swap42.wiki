@@ -1,6 +1,3 @@
-
-# Guide
-
 On my journey of this project I think there are 3 core concepts that we need to focus
 - [Data structure](https://www.geeksforgeeks.org/data-structures/) (we use [stack](https://www.geeksforgeeks.org/stack-data-structure/))
 - Algorithm implementation

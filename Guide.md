@@ -30,8 +30,9 @@ If we see pattern of QuickSort it actually partition random number to the left i
 Then 2 stack `a` and `b` maybe not enough becuase we need to partition it over and over again. And that why we have to look way use stack more effiency.
 
 - becuase we have `rotate` instruction so we can assume we got 4 position `top_a`, `top_b`, `bottom_a`, `bottom_b`
-
-![Image Alt Text](../assets/stack_position.jpg)
+<p align="left">
+  <img src="https://github.com/pvudthic/Push_swap42/blob/main/assets/stack_position.jpg" alt="logo" width="auto" height="500px" />
+</p>
 
 The key ideal is If we have `[3, 2, 5, 0, 1, 8, ...]` for random number and choose **2 pivot** not just only 1 pivot then we can split it to `min`, `mid`, `max`
 ```c
